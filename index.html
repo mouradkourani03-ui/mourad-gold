@@ -2,128 +2,128 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mourad Gold AI</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mourad Gold | مجوهرات مراد</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#101010;color:#fff;font-family:Arial,sans-serif}
-header{background:#191919;padding:25px 15px;text-align:center;border-bottom:1px solid #c9a54a}
-h1{color:#d9b65b;margin:8px}
-header p{color:#bbb}
-nav{display:flex;justify-content:center;gap:10px;padding:15px;flex-wrap:wrap}
-nav button,.btn{background:#c9a54a;color:#111;border:0;padding:12px 17px;border-radius:9px;font-weight:bold;cursor:pointer}
-main{padding:15px;max-width:850px;margin:auto}
-.card{background:#202020;border:1px solid #705c2c;border-radius:15px;padding:20px;margin:15px 0}
-h2{color:#d9b65b}
-input,select{width:100%;padding:13px;margin:8px 0;background:#111;color:white;border:1px solid #8d7139;border-radius:8px}
-.result{font-size:24px;color:#e5c36c;font-weight:bold}
-.page{display:none}
-.page.active{display:block}
-.product{border-bottom:1px solid #444;padding:12px}
-footer{text-align:center;padding:25px;color:#aaa}
+body{margin:0;background:#fff;color:#29251e;font-family:Arial,sans-serif}
+header{background:#fff;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #eee;position:sticky;top:0;z-index:5}
+.logo{font-size:25px;font-weight:bold;color:#b18a3b}
+.logo span{display:block;font-size:11px;letter-spacing:4px;text-align:center;color:#777}
+.cart{border:1px solid #c5a45b;padding:10px 15px;border-radius:25px;background:white;color:#9c762e}
+.hero{background:linear-gradient(120deg,#fff,#f8f2e6);text-align:center;padding:75px 15px}
+.hero small{color:#ad873d;letter-spacing:3px}
+.hero h1{font-size:38px;margin:18px 0;color:#9e792f}
+.hero p{color:#777;line-height:2}
+.btn{display:inline-block;background:#b18a3b;color:white;padding:13px 27px;border-radius:4px;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+section{padding:45px 6%}
+.heading{text-align:center;margin-bottom:30px}
+.heading h2{color:#a17b34}
+.heading p{color:#888}
+.categories{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.categories button{padding:10px 20px;background:white;border:1px solid #c5a45b;border-radius:25px;color:#98732e;cursor:pointer}
+.categories button.active{background:#b18a3b;color:white}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:22px}
+.product{border:1px solid #eee;border-radius:8px;overflow:hidden;text-align:center;padding-bottom:20px;transition:.2s}
+.product:hover{box-shadow:0 5px 20px #0001;transform:translateY(-3px)}
+.product-img{height:190px;background:#f8f4ec;display:flex;align-items:center;justify-content:center;font-size:75px}
+.product h3{margin:15px 0 8px}
+.price{color:#b18a3b;font-weight:bold;margin-bottom:15px}
+.product button{background:#b18a3b;color:white;border:0;padding:10px 20px;border-radius:4px;cursor:pointer}
+.about{background:#faf7f0;text-align:center;line-height:2}
+.contact{text-align:center}
+footer{background:#29251e;color:white;text-align:center;padding:25px}
+#count{font-weight:bold}
 </style>
 </head>
 <body>
 
 <header>
-<h1>💎 Mourad Gold AI</h1>
-<p>عالم المجوهرات والذهب الذكي</p>
+<div class="logo">MOURAD GOLD<span>JEWELLERY</span></div>
+<div class="cart">🛍️ السلة: <span id="count">0</span></div>
 </header>
 
-<nav>
-<button onclick="show('home')">الرئيسية</button>
-<button onclick="show('shop')">المتجر</button>
-<button onclick="show('gold')">حساب الذهب</button>
-<button onclick="show('admin')">إدارة المحل</button>
-</nav>
-
-<main>
-
-<section id="home" class="page active">
-<div class="card">
-<h2>مرحبا بك في Mourad Gold AI</h2>
-<p>اكتشف عالم الذهب والمجوهرات بتجربة عصرية وفاخرة.</p>
-<button class="btn" onclick="show('shop')">اكتشف المتجر</button>
+<div class="hero">
+<small>الفخامة تبدأ من هنا</small>
+<h1>مرحبا بكم في Mourad Gold</h1>
+<p>اكتشفوا عالم المجوهرات الراقية<br>أناقة، جمال وفخامة في كل قطعة.</p>
+<a href="#shop" class="btn">اكتشف مجموعتنا</a>
 </div>
-<div class="card">
-<h2>✨ الذكاء الاصطناعي</h2>
-<p>قريبا: مساعد ذكي لتصميم المجوهرات واقتراح الأفكار.</p>
-</div>
-</section>
 
-<section id="shop" class="page">
-<div class="card">
-<h2>💍 متجر المجوهرات</h2>
-<div id="products">
-<p>مرحبا بك! أضف منتجاتك من إدارة المحل.</p>
+<section id="shop">
+<div class="heading">
+<h2>مجموعتنا الفاخرة</h2>
+<p>اختاروا القطعة التي تناسب أناقتكم</p>
 </div>
-</div>
-</section>
 
-<section id="gold" class="page">
-<div class="card">
-<h2>🪙 حاسبة الذهب</h2>
-<label>سعر الغرام بالدرهم</label>
-<input id="price" type="number" placeholder="مثلا 1000">
-<label>الوزن بالغرام</label>
-<input id="weight" type="number" placeholder="مثلا 10">
-<label>العيار</label>
-<select id="karat">
-<option value="24">24 قيراط</option>
-<option value="22">22 قيراط</option>
-<option value="21">21 قيراط</option>
-<option value="18" selected>18 قيراط</option>
-<option value="14">14 قيراط</option>
-</select>
-<button class="btn" onclick="calculate()">احسب الثمن</button>
-<p id="answer" class="result">0 DH</p>
-<p>الحساب تقديري، ولا يشمل المصنعية أو الضرائب.</p>
+<div class="categories">
+<button class="active" onclick="filter('الكل',this)">الكل</button>
+<button onclick="filter('خواتم',this)">خواتم</button>
+<button onclick="filter('قلادات',this)">قلادات</button>
+<button onclick="filter('أساور',this)">أساور</button>
+<button onclick="filter('أقراط',this)">أقراط</button>
 </div>
-</section>
+<br><br>
 
-<section id="admin" class="page">
-<div class="card">
-<h2>📦 إدارة المحل</h2>
-<label>اسم المنتج</label>
-<input id="name" placeholder="مثلا خاتم ذهبي">
-<label>الثمن بالدرهم</label>
-<input id="cost" type="number" placeholder="الثمن">
-<button class="btn" onclick="addProduct()">إضافة المنتج</button>
-<h3>المنتجات المسجلة</h3>
-<div id="inventory"></div>
+<div class="products" id="products">
+<div class="product" data-type="خواتم">
+<div class="product-img">💍</div>
+<h3>خاتم ذهبي فاخر</h3>
+<div class="price">ابتداءً من 1500 DH</div>
+<button onclick="add()">أضف إلى السلة</button>
+</div>
+<div class="product" data-type="قلادات">
+<div class="product-img">📿</div>
+<h3>قلادة أنيقة</h3>
+<div class="price">ابتداءً من 2200 DH</div>
+<button onclick="add()">أضف إلى السلة</button>
+</div>
+<div class="product" data-type="أساور">
+<div class="product-img">✨</div>
+<h3>سوار ذهبي</h3>
+<div class="price">ابتداءً من 1800 DH</div>
+<button onclick="add()">أضف إلى السلة</button>
+</div>
+<div class="product" data-type="أقراط">
+<div class="product-img">💎</div>
+<h3>أقراط فاخرة</h3>
+<div class="price">ابتداءً من 1200 DH</div>
+<button onclick="add()">أضف إلى السلة</button>
+</div>
 </div>
 </section>
 
-</main>
+<section class="about">
+<div class="heading"><h2>من نحن؟</h2></div>
+<p>مرحباً بكم في Mourad Gold، وجهتكم لاكتشاف أجمل المجوهرات والتصاميم الراقية. نحرص على تقديم الأناقة والجودة في كل قطعة.</p>
+</section>
+
+<section class="contact">
+<div class="heading">
+<h2>تواصلوا معنا</h2>
+<p>نحن سعداء بخدمتكم والإجابة عن استفساراتكم.</p>
+</div>
+<a class="btn" href="https://wa.me/" target="_blank">تواصل معنا عبر واتساب</a>
+</section>
 
 <footer>
-💎 Mourad Gold AI © 2026
+<div class="logo">MOURAD GOLD</div>
+<p>© 2026 جميع الحقوق محفوظة</p>
 </footer>
 
 <script>
-function show(id){
-document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
-document.getElementById(id).classList.add('active');
+let count=0;
+function add(){
+count++;
+document.getElementById('count').textContent=count;
+alert('تمت إضافة المنتج إلى السلة!');
 }
-function calculate(){
-let p=Number(document.getElementById('price').value);
-let w=Number(document.getElementById('weight').value);
-let k=Number(document.getElementById('karat').value);
-if(p<=0||w<=0){alert('أدخل القيم الصحيحة');return;}
-let total=p*w*k/24;
-document.getElementById('answer').textContent=total.toFixed(2)+' DH';
-}
-function addProduct(){
-let n=document.getElementById('name').value;
-let c=Number(document.getElementById('cost').value);
-if(!n||c<=0){alert('أدخل معلومات المنتج');return;}
-let item=document.createElement('div');
-item.className='product';
-item.textContent=n+' — '+c+' DH';
-document.getElementById('products').appendChild(item);
-document.getElementById('inventory').appendChild(item.cloneNode(true));
-document.getElementById('name').value='';
-document.getElementById('cost').value='';
+function filter(type,button){
+document.querySelectorAll('.categories button').forEach(b=>b.classList.remove('active'));
+button.classList.add('active');
+document.querySelectorAll('.product').forEach(p=>{
+p.style.display=(type==='الكل'||p.dataset.type===type)?'block':'none';
+});
 }
 </script>
 </body>
