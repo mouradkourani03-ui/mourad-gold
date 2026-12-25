@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mourad Gold AI</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101010;color:#fff;font-family:Arial,sans-serif}
+header{background:#191919;padding:25px 15px;text-align:center;border-bottom:1px solid #c9a54a}
+h1{color:#d9b65b;margin:8px}
+header p{color:#bbb}
+nav{display:flex;justify-content:center;gap:10px;padding:15px;flex-wrap:wrap}
+nav button,.btn{background:#c9a54a;color:#111;border:0;padding:12px 17px;border-radius:9px;font-weight:bold;cursor:pointer}
+main{padding:15px;max-width:850px;margin:auto}
+.card{background:#202020;border:1px solid #705c2c;border-radius:15px;padding:20px;margin:15px 0}
+h2{color:#d9b65b}
+input,select{width:100%;padding:13px;margin:8px 0;background:#111;color:white;border:1px solid #8d7139;border-radius:8px}
+.result{font-size:24px;color:#e5c36c;font-weight:bold}
+.page{display:none}
+.page.active{display:block}
+.product{border-bottom:1px solid #444;padding:12px}
+footer{text-align:center;padding:25px;color:#aaa}
+</style>
+</head>
+<body>
+
+<header>
+<h1>💎 Mourad Gold AI</h1>
+<p>عالم المجوهرات والذهب الذكي</p>
+</header>
+
+<nav>
+<button onclick="show('home')">الرئيسية</button>
+<button onclick="show('shop')">المتجر</button>
+<button onclick="show('gold')">حساب الذهب</button>
+<button onclick="show('admin')">إدارة المحل</button>
+</nav>
+
+<main>
+
+<section id="home" class="page active">
+<div class="card">
+<h2>مرحبا بك في Mourad Gold AI</h2>
+<p>اكتشف عالم الذهب والمجوهرات بتجربة عصرية وفاخرة.</p>
+<button class="btn" onclick="show('shop')">اكتشف المتجر</button>
+</div>
+<div class="card">
+<h2>✨ الذكاء الاصطناعي</h2>
+<p>قريبا: مساعد ذكي لتصميم المجوهرات واقتراح الأفكار.</p>
+</div>
+</section>
+
+<section id="shop" class="page">
+<div class="card">
+<h2>💍 متجر المجوهرات</h2>
+<div id="products">
+<p>مرحبا بك! أضف منتجاتك من إدارة المحل.</p>
+</div>
+</div>
+</section>
+
+<section id="gold" class="page">
+<div class="card">
+<h2>🪙 حاسبة الذهب</h2>
+<label>سعر الغرام بالدرهم</label>
+<input id="price" type="number" placeholder="مثلا 1000">
+<label>الوزن بالغرام</label>
+<input id="weight" type="number" placeholder="مثلا 10">
+<label>العيار</label>
+<select id="karat">
+<option value="24">24 قيراط</option>
+<option value="22">22 قيراط</option>
+<option value="21">21 قيراط</option>
+<option value="18" selected>18 قيراط</option>
+<option value="14">14 قيراط</option>
+</select>
+<button class="btn" onclick="calculate()">احسب الثمن</button>
+<p id="answer" class="result">0 DH</p>
+<p>الحساب تقديري، ولا يشمل المصنعية أو الضرائب.</p>
+</div>
+</section>
+
+<section id="admin" class="page">
+<div class="card">
+<h2>📦 إدارة المحل</h2>
+<label>اسم المنتج</label>
+<input id="name" placeholder="مثلا خاتم ذهبي">
+<label>الثمن بالدرهم</label>
+<input id="cost" type="number" placeholder="الثمن">
+<button class="btn" onclick="addProduct()">إضافة المنتج</button>
+<h3>المنتجات المسجلة</h3>
+<div id="inventory"></div>
+</div>
+</section>
+
+</main>
+
+<footer>
+💎 Mourad Gold AI © 2026
+</footer>
+
+<script>
+function show(id){
+document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+}
+function calculate(){
+let p=Number(document.getElementById('price').value);
+let w=Number(document.getElementById('weight').value);
+let k=Number(document.getElementById('karat').value);
+if(p<=0||w<=0){alert('أدخل القيم الصحيحة');return;}
+let total=p*w*k/24;
+document.getElementById('answer').textContent=total.toFixed(2)+' DH';
+}
+function addProduct(){
+let n=document.getElementById('name').value;
+let c=Number(document.getElementById('cost').value);
+if(!n||c<=0){alert('أدخل معلومات المنتج');return;}
+let item=document.createElement('div');
+item.className='product';
+item.textContent=n+' — '+c+' DH';
+document.getElementById('products').appendChild(item);
+document.getElementById('inventory').appendChild(item.cloneNode(true));
+document.getElementById('name').value='';
+document.getElementById('cost').value='';
+}
+</script>
+</body>
+</html>
